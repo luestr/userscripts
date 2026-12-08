@@ -13,3 +13,5 @@
 | 7  | [磁力狗广告过滤](https://raw.githubusercontent.com/luestr/userscripts/main/adblock/clg_adblock.user.js)             | [https://clg63.top](https://clg63.top)               |
 | 8  | [月色视频网广告过滤](https://raw.githubusercontent.com/luestr/userscripts/main/adblock/yuese_adblock.user.js)             | [https://yuese01.cc](https://yuese01.cc)               |
 | 9  | [肉视频网广告过滤](https://raw.githubusercontent.com/luestr/userscripts/main/adblock/rou_video_adblock.user.js)             | [https://rou.video](https://rou.video)               |
+| 10  | [123AV网广告过滤](https://raw.githubusercontent.com/luestr/userscripts/main/adblock/123av_adblock.user.js)             | [https://123av.com](https://123av.com)               |
+| 11  | [野果短剧网广告过滤](https://raw.githubusercontent.com/luestr/userscripts/main/adblock/yeguodj_adblock.user.js)             | [https://yeguodj.com](https://yeguodj.com)               |
